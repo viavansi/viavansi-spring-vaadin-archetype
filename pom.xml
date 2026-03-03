@@ -5,12 +5,12 @@
   <version>1.0.0.0</version>
   <packaging>jar</packaging>
   <distributionManagement>
-		<repository>
-			<id>viavansi</id>
-			<name>Viavansi Repository</name>
-			<url>http://repositorio.viavansi.com/libs-releases-local</url>
-		</repository>
-	</distributionManagement>
+        <repository>
+            <id>libs-release-local</id>
+            <name>Viafirma Repository</name>
+            <url>https://repositorio.viafirma.com/artifactory/libs-release-local</url>
+        </repository>
+    </distributionManagement>
 	<build>
 		<plugins>
 			<plugin>
