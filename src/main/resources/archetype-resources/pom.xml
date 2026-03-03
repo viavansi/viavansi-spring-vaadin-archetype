@@ -8,8 +8,9 @@
   <packaging>war</packaging>
   <repositories>
         <repository>
-            <id>Viavansi</id>
-            <url>http://repositorio.viavansi.com/repo</url>
+            <id>viafirma-mirror</id>
+            <name>Viavansi Repositorio</name>
+            <url>https://repositorio.viafirma.com/artifactory/repo</url>
         </repository>
         <repository>
             <id>jcenter-snapshots</id>
