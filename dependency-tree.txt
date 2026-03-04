@@ -1,0 +1,1 @@
+com.viavansi:viavansi-spring-vaadin-archetype:jar:1.0.0.0
